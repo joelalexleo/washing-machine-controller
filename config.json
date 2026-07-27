@@ -1,0 +1,33 @@
+{
+    "default_preset": "normal",
+    "watchdog_limit_sec": 30.0,
+    "presets": {
+        "quick": {
+            "fill_sim_sec": 3.0,
+            "washing_sec": 5.0,
+            "draining_wash_sec": 2.0,
+            "rinsing_sec": 4.0,
+            "draining_rinse_sec": 2.0,
+            "spinning_sec": 4.0,
+            "done_hold_sec": 3.0
+        },
+        "normal": {
+            "fill_sim_sec": 5.0,
+            "washing_sec": 10.0,
+            "draining_wash_sec": 3.0,
+            "rinsing_sec": 8.0,
+            "draining_rinse_sec": 3.0,
+            "spinning_sec": 8.0,
+            "done_hold_sec": 3.0
+        },
+        "heavy": {
+            "fill_sim_sec": 7.0,
+            "washing_sec": 16.0,
+            "draining_wash_sec": 3.0,
+            "rinsing_sec": 12.0,
+            "draining_rinse_sec": 3.0,
+            "spinning_sec": 12.0,
+            "done_hold_sec": 3.0
+        }
+    }
+}
